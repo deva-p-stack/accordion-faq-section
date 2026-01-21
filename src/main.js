@@ -1,48 +1,19 @@
 import './style.css'
 
 
-let addbtn = document.querySelector('.addbtn');
-let textp = document.querySelector('.text-content')
+document.addEventListener("DOMContentLoaded", () => {
+    
+  const buttons = document.querySelectorAll(".addbtn");
 
-let addbtn2 = document.querySelector('.addbtn2');
-let textp2 = document.querySelector('.text-content2')
+  buttons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const card = btn.closest(".card");        
+      const text = card.querySelector(".text-content"); 
 
-let addbtn3 = document.querySelector('.addbtn3');
-let textp3 = document.querySelector('.text-content3');
-
-
-addbtn.addEventListener("click",function(){
-textp.classList.toggle("hidden");
-})
-  
-
-addbtn2.addEventListener("click",function(){
-textp2.classList.toggle("hidden");
-})
-
-addbtn3.addEventListener("click",function(){
-textp3.classList.toggle("hidden");
-})
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+      text.classList.toggle("hidden");
+    });
+  });
+});
 
 
 
